@@ -1,0 +1,52 @@
+[
+  {
+    "id": "places-cafes--seoul-seongdong",
+    "region": "서울 성동구",
+    "category": "카페"
+  },
+  {
+    "id": "services-beauty-hair--seoul-seongdong",
+    "region": "서울 성동구",
+    "category": "미용실"
+  },
+  {
+    "id": "places-cafes--seoul-mapo",
+    "region": "서울 마포구",
+    "category": "카페"
+  },
+  {
+    "id": "services-beauty-hair--seoul-mapo",
+    "region": "서울 마포구",
+    "category": "미용실"
+  },
+  {
+    "id": "places-cafes--seoul-gangnam",
+    "region": "서울 강남구",
+    "category": "카페"
+  },
+  {
+    "id": "services-beauty-hair--seoul-gangnam",
+    "region": "서울 강남구",
+    "category": "미용실"
+  },
+  {
+    "id": "places-cafes--gg-suwon",
+    "region": "경기 수원시",
+    "category": "카페"
+  },
+  {
+    "id": "places-cafes--incheon",
+    "region": "인천광역시",
+    "category": "카페"
+  },
+  {
+    "id": "places-cafes--busan",
+    "region": "부산광역시",
+    "category": "카페"
+  },
+  {
+    "id": "places-cafes--jeju",
+    "region": "제주특별자치도",
+    "category": "카페"
+  }
+]
